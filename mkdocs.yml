@@ -1,0 +1,8 @@
+site_name: youtube-pipeline
+site_description: Source of truth. Mirrored out to github.com/gustav0thethird/youtube-pipeline.
+
+plugins:
+  - techdocs-core
+
+nav:
+  - Home: index.md
