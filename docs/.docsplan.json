@@ -1,0 +1,70 @@
+{
+  "pages": [
+    {
+      "path": "index.md",
+      "title": "Overview",
+      "globs": [
+        "**/*"
+      ],
+      "summary": "An introduction to the YouTube Pipeline project, its purpose, and key features."
+    },
+    {
+      "path": "readme.md",
+      "title": "Getting Started",
+      "globs": [
+        "README.md",
+        "SETUP_WINDOWS.md"
+      ],
+      "summary": "Instructions on how to set up and run the YouTube Pipeline, including prerequisites and quick start guide."
+    },
+    {
+      "path": "script_format.md",
+      "title": "Script Format",
+      "globs": [
+        "SCRIPT_PROMPT.md",
+        "example_script.txt"
+      ],
+      "summary": "Details on the required format for scripts used in the pipeline, including examples."
+    },
+    {
+      "path": "voices.md",
+      "title": "Voice Options",
+      "globs": [
+        "youtube_pipeline.py"
+      ],
+      "summary": "Information on the available voice options for the text-to-speech functionality."
+    },
+    {
+      "path": "options.md",
+      "title": "Command Line Options",
+      "globs": [
+        "youtube_pipeline.py"
+      ],
+      "summary": "A comprehensive list of command line options available for customizing the pipeline's behavior."
+    },
+    {
+      "path": "troubleshooting.md",
+      "title": "Troubleshooting",
+      "globs": [
+        "SETUP_WINDOWS.md"
+      ],
+      "summary": "Common issues and solutions related to the setup and execution of the YouTube Pipeline."
+    },
+    {
+      "path": "deployment.md",
+      "title": "Deployment",
+      "globs": [
+        ".gitlab-ci.yml"
+      ],
+      "summary": "Guidelines for deploying the YouTube Pipeline, including CI/CD configurations."
+    },
+    {
+      "path": "architecture.md",
+      "title": "Architecture",
+      "globs": [
+        "catalog-info.yaml"
+      ],
+      "summary": "An overview of the architecture of the YouTube Pipeline, including its components and interactions."
+    }
+  ]
+}

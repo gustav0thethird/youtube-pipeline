@@ -2,19 +2,21 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: youtube-pipeline
-  description: Local, free pipeline for generating and processing YouTube content
+  description: A local pipeline for creating faceless YouTube videos from text scripts
+    without subscriptions or cloud services.
   annotations:
     backstage.io/techdocs-ref: dir:.
     gitlab.com/project-slug: yditj/projects/apps/youtube-pipeline
   links:
-    - url: https://github.com/gustav0thethird/youtube-pipeline
-      title: GitHub
-      icon: github
+  - url: https://github.com/gustav0thethird/youtube-pipeline
+    title: GitHub
+    icon: github
   tags:
-    - python
-    - media
-    - pipeline
-    - apps
+  - youtube
+  - video-production
+  - automation
+  - python
+  - tts
 spec:
   type: service
   lifecycle: production

@@ -1,9 +1,13 @@
 site_name: youtube-pipeline
 site_description: Local, free pipeline for generating and processing YouTube content
-
 plugins:
-  - techdocs-core
-
+- techdocs-core
 nav:
-  - Home: index.md
-  - Readme: readme.md
+- Overview: index.md
+- Getting Started: readme.md
+- Script Format: script_format.md
+- Voice Options: voices.md
+- Command Line Options: options.md
+- Troubleshooting: troubleshooting.md
+- Deployment: deployment.md
+- Architecture: architecture.md
